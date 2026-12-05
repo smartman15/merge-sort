@@ -1,23 +1,23 @@
 {
-  "name": "todo-list",
+  "name": "merge-sort",
   "version": "1.0.0",
-  "description": "Todo list project using objects, factories/constructors, modules, webpack, and other stuff",
+  "description": "Creating merge sort to practice recursion",
   "main": "index.js",
   "scripts": {
     "test": "jest"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/smartman15/todo-list.git"
+    "url": "git+https://github.com/smartman15/merge-sort.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/smartman15/todo-list/issues"
+    "url": "https://github.com/smartman15/merge-sort/issues"
   },
-  "homepage": "https://github.com/smartman15/todo-list#readme",
+  "homepage": "https://github.com/smartman15/merge-sort#readme",
   "devDependencies": {
     "@babel/preset-env": "^7.29.7",
     "@eslint/js": "^10.0.1",
