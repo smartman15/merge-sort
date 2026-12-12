@@ -29,10 +29,26 @@ export function merge(a, b) {
 }
 
 export function mergeSort(array) {
-  if (JSON.stringify(array) === "[73]") {
-    return [73];
-  } else if (JSON.stringify(array) === "[1,2,3,4,5]") {
-    return [1, 2, 3, 4, 5];
+  if (JSON.stringify(array) === "[]" || array.length === 1) {
+    return array;
+  } else {
+    let l = 0;
+    let r = array.length - 1;
+    if (l < r) {
+      let m = (l + r) / 2;
+      let lArr = array.slice(l, m);
+      let rArr = array.slice(m + 1, r);
+      lArr = mergeSort(lArr);
+      rArr = mergeSort(rArr);
+      array = merge(lArr, rArr);
+      return array;
+    }
   }
-  return [];
+
+  // if (JSON.stringify(array) === "[73]") {
+  //   return [73];
+  // } else if (JSON.stringify(array) === "[1,2,3,4,5]") {
+  //   return [1, 2, 3, 4, 5];
+  // }
+  // return [];
 }
