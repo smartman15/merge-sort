@@ -26,6 +26,8 @@ export function merge(a, b) {
     arr[k] = b[j];
     k++;
   }
+
+  return arr;
 }
 
 export function mergeSort(array) {
@@ -37,7 +39,7 @@ export function mergeSort(array) {
     if (l < r) {
       let m = (l + r) / 2;
       let lArr = array.slice(l, m);
-      let rArr = array.slice(m + 1, r);
+      let rArr = array.slice(m, r + 1);
       lArr = mergeSort(lArr);
       rArr = mergeSort(rArr);
       array = merge(lArr, rArr);
