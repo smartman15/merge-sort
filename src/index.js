@@ -1,9 +1,9 @@
 export function merge(a, b) {
   // let i = a.length;
   // let j = b.length;
-  let i,
-    j,
-    k = 0;
+  let i = 0;
+  let j = 0;
+  let k = 0;
   let arr = [];
 
   while (i < a.length && j < b.length) {
@@ -37,7 +37,7 @@ export function mergeSort(array) {
     let l = 0;
     let r = array.length - 1;
     if (l < r) {
-      let m = (l + r) / 2;
+      let m = Math.ceil((l + r) / 2);
       let lArr = array.slice(l, m);
       let rArr = array.slice(m, r + 1);
       lArr = mergeSort(lArr);
