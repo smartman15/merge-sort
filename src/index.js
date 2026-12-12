@@ -1,4 +1,32 @@
-export function merge(array) {}
+export function merge(a, b) {
+  // let i = a.length;
+  // let j = b.length;
+  let i,
+    j,
+    k = 0;
+  let arr = [];
+
+  while (i < a.length && j < b.length) {
+    if (a[i] <= b[j]) {
+      arr[k] = a[i];
+      i++;
+      k++;
+    } else {
+      arr[k] = b[j];
+      j++;
+      k++;
+    }
+  }
+
+  for (i; i < a.length; i++) {
+    arr[k] = a[i];
+    k++;
+  }
+  for (j; j < b.length; j++) {
+    arr[k] = b[j];
+    k++;
+  }
+}
 
 export function mergeSort(array) {
   if (JSON.stringify(array) === "[73]") {
